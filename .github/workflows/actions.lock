@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
-        - 'reviewdog/action-actionlint@v1.84.1'
+        - 'reviewdog/action-actionlint@v1.85.0'
         - 'ruby/setup-ruby@v1.345.0'
     '.github/workflows/renovate.yml':
         - 'actions/checkout@v7.0.1'
@@ -26,9 +26,9 @@ dependencies:
         commit: 'sha1-820762786026740c76f36085b0efc47a31fe5020'
         owner_id: 44036562
         repo_id: 189476904
-    'reviewdog/action-actionlint@v1.84.1':
-        ref: 'v1.84.1'
-        commit: 'sha1-ae857e78c1b42b3d0a49637181b09d3d56d402b4'
+    'reviewdog/action-actionlint@v1.85.0':
+        ref: 'v1.85.0'
+        commit: 'sha1-21b0d2b49e827194ccb5d015624c00b5a84c093b'
         owner_id: 48765237
         repo_id: 385059686
     'ruby/setup-ruby@v1.345.0':

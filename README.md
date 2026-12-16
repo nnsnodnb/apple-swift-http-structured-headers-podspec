@@ -2,14 +2,14 @@
 
 ## Required
 
-- Swift 6.4.2 or later
+- Swift 6.4.4 or later
 
 ## Usage
 
 ```ruby
 pod 'swift-http-structured-headers',
     :git => 'https://github.com/nnsnodnb/apple-swift-http-structured-headers-podspec.git',
-    :tag => '1.7.0'
+    :tag => '1.7.1'
 ```
 
 Following to Swift Package Manager's usage.

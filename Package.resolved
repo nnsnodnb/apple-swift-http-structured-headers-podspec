@@ -1,13 +1,13 @@
 {
-  "originHash" : "81eb2efcf8df59b821984f80361de5a52836ddedb83225b60effaf8b2595dcbe",
+  "originHash" : "b59d6cddca6ce884b9f5bd323a4660a75110f02fdbc8925c1e53cd1860fd3286",
   "pins" : [
     {
       "identity" : "swift-http-structured-headers",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-http-structured-headers.git",
       "state" : {
-        "revision" : "933538faa42c432d385f02e07df0ace7c5ecfc47",
-        "version" : "1.7.0"
+        "revision" : "cfb78247f663f968bdc51d33cdcce9507a7c35a2",
+        "version" : "1.7.1"
       }
     }
   ],

@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		WFvT7zwj5fN4U2YjPSXTWtlfPlI=
+		f5jC1Awbg/lJ7eHev8k3/nmzbiI=
 		</data>
 		<key>ios-arm64/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64/StructuredFieldValues.framework/StructuredFieldValues</key>
 		<data>
-		dyr5gFT2TcLPfEXRu9kl2l8uKts=
+		JlDmHnkTVGRoSgM+j9iCkg9eJ44=
 		</data>
 		<key>ios-arm64/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Resources/DWARF/StructuredFieldValues</key>
 		<data>
-		njKpJou9+5K9N87TqeierYa56pc=
+		d1zzf2u2QOQ1qGvZ0EjNuyV2Qeg=
 		</data>
 		<key>ios-arm64/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Resources/Relocations/aarch64/StructuredFieldValues.yml</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		q/lyHAdQUw0ssem64v/fgwJoQoE=
+		lQTEWxCGPZ6OkeU1Af7S81e5P+g=
 		</data>
 		<key>ios-arm64_x86_64-simulator/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		dhrjNkjUyIf4wWPB6yrjxx2PjUY=
+		bkbTRAcKd1MknWuEtzknc1LJXnU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/StructuredFieldValues.framework/StructuredFieldValues</key>
 		<data>
-		BG9zo9PyOKU7ssK8Ko7Z6znbsiM=
+		hof/UURjlano8/mDMcUOj/b5pWY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Resources/DWARF/StructuredFieldValues</key>
 		<data>
-		cp7qQVndx7c6X31zwnxHETcLrqI=
+		IQL/wyi9LBYhjyRFXomV8zFYjZM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Resources/Relocations/aarch64/StructuredFieldValues.yml</key>
 		<data>
@@ -145,7 +145,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CVfwKBliI3SEqSn9jXyq0BVvQa8sGmUK4xiSQB/f0/Y=
+			DB43Zw39TqBG/zxoRCY+YP97uOnyB4lf21EyACmCaN4=
 			</data>
 		</dict>
 		<key>ios-arm64/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -187,7 +187,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UTlReo6xQXvVO0W3W/6bzzbvAGUDZMkUQfxLCUPkHwg=
+			qD5rhY8BOz2NkhCpJJj0BXOXhJLnCSMNlXOLFQ9YmpY=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Info.plist</key>
@@ -201,7 +201,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MiSTrArdiiBo6brqS9RIaWko10XsnUx2wON+jSb7U34=
+			WxL7uet95NyiXILv70Dr01SkC6Imjmy5+AkpetVqHL4=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Resources/Relocations/aarch64/StructuredFieldValues.yml</key>
@@ -229,14 +229,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			grQJPhqrrJVFU6uPYe/vV8AT+UhS9/KrYFSIHHLvLwA=
+			1k+qeM3h5Y3m54Xkg+a+t514qvka9z7wN4b6D+M32Pg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7xLcS0GQmnv4qIAjCaRm7HkaDDs/HpiYqAmPsmgJTaA=
+			dsQt8TzBxoETvuaMAM8t05xWSWlYg/gUAsY4lkGNOuo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/StructuredFieldValues.framework/Modules/StructuredFieldValues.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -306,7 +306,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uwEGKAxAepf5Fx3ksFtDhV0XZd+artoNdrOXqXhnhQU=
+			OWhmZEVhYNOUqOIjzB7KggK1lonY9y543z3IHfxAdw8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Info.plist</key>
@@ -320,7 +320,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X+jskcZxtTzV46LorDSzuL23cXMI/pWNnVtXFFB9UEQ=
+			3ZYroLau1mBgTGoF3JkL5jmBxnid7N5HX4Vma906Zak=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/StructuredFieldValues.framework.dSYM/Contents/Resources/Relocations/aarch64/StructuredFieldValues.yml</key>

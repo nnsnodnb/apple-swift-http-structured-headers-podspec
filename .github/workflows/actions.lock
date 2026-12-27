@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
         - 'reviewdog/action-actionlint@v1.85.1'
-        - 'ruby/setup-ruby@v1.349.0'
+        - 'ruby/setup-ruby@v1.353.0'
     '.github/workflows/renovate.yml':
         - 'actions/checkout@v7.0.1'
         - 'suzuki-shunsuke/github-action-renovate-config-validator@v2.5.0'
@@ -31,9 +31,9 @@ dependencies:
         commit: 'sha1-63472f129a96809089d4399247e62e489ab2d3ec'
         owner_id: 48765237
         repo_id: 385059686
-    'ruby/setup-ruby@v1.349.0':
-        ref: 'v1.349.0'
-        commit: 'sha1-d04e0ade5751d863a3a446549819cebffb0a6973'
+    'ruby/setup-ruby@v1.353.0':
+        ref: 'v1.353.0'
+        commit: 'sha1-34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b'
         owner_id: 210414
         repo_id: 231208785
     'suzuki-shunsuke/github-action-renovate-config-validator@v2.5.0':
